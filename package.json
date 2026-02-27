@@ -23,7 +23,7 @@
     "lodash.clone": "4.5.0",
     "lodash.defaultsdeep": "^4.6.1",
     "lodash.merge": "^4.6.2",
-    "minimatch": "3.0.4",
+    "minimatch": "3.1.4",
     "mkpath": "1.0.0",
     "npm-check-updates": "^3.2.0",
     "nw": "^0.42.2",
